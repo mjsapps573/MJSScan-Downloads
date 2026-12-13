@@ -33,14 +33,22 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
     steps:
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5, pinned: this job holds the signing key
         with:
           python-version: "3.12"
 
       - name: Get the bundle tool
         run: |
-          pip install --quiet cryptography
+          # exact versions and hashes: the signing key is used by this code
+          cat > "$RUNNER_TEMP/req.txt" <<'EOF'
+          cryptography==51.0.1 --hash=sha256:aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9 --hash=sha256:da039a0be9bf0d9f45d9993dc73335791f254049fb0acedf83b8af86d6dd99d4 --hash=sha256:17805e0fa1d90997b0841d4091e7f96b333af9ad5807f6dfee3ea2e630f5ed54
+          cffi==2.1.1 --hash=sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
+          pycparser==3.12 --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
+          EOF
+          pip install --quiet --require-hashes --only-binary=:all: -r "$RUNNER_TEMP/req.txt"
           gh release download bundle-tool -R "$REPO" -p 'mjsscan-bundle-tool.zip'
+          # change this line whenever a new bundle tool is uploaded
+          echo '1bdc700aa296b2c1fb48d60a58cb7e652978f1495f9a8becd325bb141f2c4c2b  mjsscan-bundle-tool.zip' | sha256sum -c -
           echo "PYTHONPATH=$PWD/mjsscan-bundle-tool.zip" >> "$GITHUB_ENV"
           PYTHONPATH="$PWD/mjsscan-bundle-tool.zip" python -c "from mjsscan import bundle, __version__; bundle.check; print('bundle tool from MJSScan', __version__)"
 
@@ -62,7 +70,8 @@ jobs:
 
       - name: Check it before anyone can download it
         run: |
-          pub=$(python -c "from mjsscan import bundle; print(bundle.VENDOR_KEY)")
+          # written here, not read from the tool: a swapped tool must not be able to name its own key
+          pub='Z3xUAfgW7oOIreOVnIMTAp0gUHH0fgrBYsacbsZVOGU='
           if gh release download data -R "$REPO" -p 'MJSScan-data-latest.zip' -O previous.zip 2>/dev/null; then prev="--previous previous.zip"; else prev=""; fi
           python -m mjsscan.bundle check "$NAME" --trust "$pub" $prev
 

@@ -10,7 +10,7 @@ code is not here.
 
 | Computer | File |
 |---|---|
-| Windows 11 Pro / Windows 10 Pro / Windows Server (Intel or AMD), not Windows Home | [MJSScan-Setup-x64.exe](https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-x64.exe) |
+| Windows 11 or 10 (Pro, Enterprise or Education) or Windows Server (Intel or AMD), not Windows Home | [MJSScan-Setup-x64.exe](https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-x64.exe) |
 | Windows on ARM, not Windows Home | [MJSScan-Setup-arm64.exe](https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-arm64.exe) |
 | Mac with Apple silicon (macOS 12 or newer) | [MJSScan-macOS-arm64.pkg](https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-arm64.pkg) |
 | Mac with an Intel processor (macOS 12 or newer) | [MJSScan-macOS-x86_64.pkg](https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-x86_64.pkg) |
