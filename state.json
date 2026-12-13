@@ -19,25 +19,25 @@
    "version": "2.0.72"
   },
   "MJSScan-Windows-arm64.mjsupdate": {
-   "count": 1,
+   "count": 3,
    "id": 873709564,
    "uploaded": "2026-12-13T08:17:50Z",
    "version": "2.0.72"
   },
   "MJSScan-Windows-x64.mjsupdate": {
-   "count": 1,
+   "count": 3,
    "id": 873709620,
    "uploaded": "2026-12-13T08:17:51Z",
    "version": "2.0.72"
   },
   "MJSScan-linux.mjsupdate": {
-   "count": 1,
+   "count": 3,
    "id": 873710181,
    "uploaded": "2026-12-13T08:17:50Z",
    "version": "2.0.72"
   },
   "MJSScan-macOS-arm64.mjsupdate": {
-   "count": 1,
+   "count": 3,
    "id": 873708757,
    "uploaded": "2026-12-13T08:17:38Z",
    "version": "2.0.72"
@@ -49,7 +49,7 @@
    "version": "2.0.72"
   },
   "MJSScan-macOS-x86_64.mjsupdate": {
-   "count": 1,
+   "count": 3,
    "id": 873708758,
    "uploaded": "2026-12-13T08:17:39Z",
    "version": "2.0.72"
@@ -198,7 +198,7 @@
   },
   {
    "date": "2026-12-13",
-   "downloads": 119,
+   "downloads": 129,
    "update_checks": 0
   }
  ],
@@ -325,5 +325,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-13T17:27:11+00:00"
+ "updated": "2026-12-13T19:06:35+00:00"
 }
