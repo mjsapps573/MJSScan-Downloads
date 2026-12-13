@@ -43,7 +43,7 @@
    "version": "2.0.72"
   },
   "MJSScan-macOS-arm64.pkg": {
-   "count": 2,
+   "count": 3,
    "id": 873708696,
    "uploaded": "2026-12-13T08:17:51Z",
    "version": "2.0.72"
@@ -198,7 +198,7 @@
   },
   {
    "date": "2026-12-13",
-   "downloads": 118,
+   "downloads": 119,
    "update_checks": 0
   }
  ],
@@ -325,5 +325,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-13T09:57:24+00:00"
+ "updated": "2026-12-13T17:27:11+00:00"
 }
