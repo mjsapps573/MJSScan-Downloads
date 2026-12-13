@@ -1,18 +1,21 @@
 {
-  "version": "1.7.11",
-  "date": "2026-12-02",
+  "version": "2.0.72",
+  "date": "2026-12-13",
   "notes": [
-    "Signed data bundles for isolated networks, published every Patch Tuesday",
-    "Encrypted backup (restore from the command line), audit log forwarding to syslog, and history retention",
-    "Software bill of materials download, and one click to turn scheduled scans or email off",
-    "Fixes found in release testing"
+    "Version 2: single sign-on, audit log, several scan schedules, connected scanners, Update Now, signed Windows installers and more.",
+    "Back up before upgrading (Settings, Backup)."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
-    "windows-x64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-x64.exe",
-    "windows-arm64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-arm64.exe",
-    "macos-arm64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-arm64.pkg",
-    "macos-x86_64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-x86_64.pkg",
-    "linux": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan.tar.gz"
+    "windows-x64": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-x64.exe",
+    "windows-arm64": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-arm64.exe",
+    "macos-arm64": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-arm64.pkg",
+    "macos-x86_64": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-x86_64.pkg",
+    "linux": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan.tar.gz",
+    "linux-update": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-linux.mjsupdate",
+    "macos-arm64-update": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-arm64.mjsupdate",
+    "macos-x86_64-update": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-x86_64.mjsupdate",
+    "windows-x64-update": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Windows-x64.mjsupdate",
+    "windows-arm64-update": "https://github.com/mjsapps573/MJSScan-Downloads/releases/download/latest/MJSScan-Windows-arm64.mjsupdate"
   }
 }
