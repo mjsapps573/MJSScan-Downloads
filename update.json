@@ -1,11 +1,11 @@
 {
-  "version": "2.0.73",
+  "version": "2.0.74",
   "date": "2026-12-13",
   "notes": [
-    "Security fixes, especially for Windows servers: updating is recommended.",
-    "An unsigned SNMPv3 answer is no longer accepted.",
-    "Ubuntu results use the list of installable updates only when it is current.",
-    "Accepted finding counts on device pages are correct."
+    "The data bundle now holds the whole NVD list; the data needs about 400 MB of disk.",
+    "An online server takes the signed bundle once, then asks NVD only for changes.",
+    "AlmaLinux 8 advisories are in the bundle.",
+    "The setup wizard no longer asks for email; set it up in Settings."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
