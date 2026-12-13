@@ -1,9 +1,11 @@
 {
-  "version": "2.0.72",
+  "version": "2.0.73",
   "date": "2026-12-13",
   "notes": [
-    "Version 2: single sign-on, audit log, several scan schedules, connected scanners, Update Now, signed Windows installers and more.",
-    "Back up before upgrading (Settings, Backup)."
+    "Security fixes, especially for Windows servers: updating is recommended.",
+    "An unsigned SNMPv3 answer is no longer accepted.",
+    "Ubuntu results use the list of installable updates only when it is current.",
+    "Accepted finding counts on device pages are correct."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
