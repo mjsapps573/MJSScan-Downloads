@@ -1,7 +1,7 @@
 # Download MJSScan
 
-**MJSScan** by [MJS Applications](https://mjsapps.net) is a vulnerability scanner for small and medium networks. It installs as a
-service on one computer (Linux, Windows or Mac) and is managed from a web page. This repository holds downloads only; the source
+**MJSScan** by [MJS Applications](https://mjsapps.net) is a vulnerability management platform for networks of every size. It installs as a
+service on one server (Linux, Windows or Mac) and is managed from a web page. This repository holds downloads only; the source
 code is not here.
 
 **Easiest:** <https://mjsapps.net/mjsscan/> has the downloads, the install steps and the user guide.
@@ -21,7 +21,7 @@ code is not here.
 
 **Install**
 - **Windows and Mac:** run the installer. Python is included. It starts MJSScan as a service and shows a one-time setup code.
-  The Mac installers are signed and checked by Apple. The Windows installers are not signed yet, so Windows ("More info", "Run anyway") may warn the first time.
+  The Windows installers are signed, and the Mac installers are signed and notarized by Apple.
 - **Linux**, as an administrator:
 
 ```
@@ -46,7 +46,7 @@ sudo curl -o /etc/apt/sources.list.d/mjsscan.sources https://mjsapps573.github.i
 sudo apt update && sudo apt install mjsscan
 ```
 
-**System requirements:** about 1 CPU core, 2 GB of memory and 5 GB of disk. Only scan networks you own or have permission to scan.
+**System requirements:** about 1 CPU core; 4 GB of memory on Linux, 2 GB free on Windows and Mac; 5 GB of disk recommended. Only scan networks you own or have permission to scan.
 The full guide, including installation for networks with no internet access, is <https://mjsapps.net/mjsscan/user-guide/>.
 
 Questions: support@mjsapps.net
