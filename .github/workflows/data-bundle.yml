@@ -1,0 +1,80 @@
+# Weekly signed data bundle — lives in mjsapps573/MJSScan-Downloads as .github/workflows/data-bundle.yml
+# (source: the private MJSScan repo's packaging/data-bundle.yml).
+#
+# Every Tuesday at 22:17 UTC (afternoon in the US Pacific zone, hours after Microsoft's Patch Tuesday release in the second week) this
+# builds a bundle. GitHub sometimes delays or skips scheduled runs, so a weekly schedule means one missed run costs a week, not a month.
+# "Run workflow" builds one at once. The newest three bundles are kept.
+#
+# What it does: builds the bundle with the bundle tool from the newest published MJSScan release, signs it with the secret
+# BUNDLE_SIGNING_KEY, checks it (signature, a trial import, not suddenly smaller than last time) and publishes it to the release
+# tagged `data`: MJSScan-data-latest.zip (a fixed address for the website) and MJSScan-data-YYYY-MM-DD.zip (the newest three are kept).
+# Optional secret NVD_API_KEY (a free key from nvd.nist.gov) makes the download about ten times faster.
+# The bundle tool is a small zip of just the needed modules, published as the asset of the release tagged `bundle-tool` (made by the
+# private repo's packaging/make_bundle_tool.py); it is independent of MJSScan app releases. Refresh it when the bundle code changes.
+name: Weekly signed data bundle
+
+on:
+  schedule:
+    - cron: "17 22 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-bundle
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Get the bundle tool
+        run: |
+          pip install --quiet cryptography
+          gh release download bundle-tool -R "$REPO" -p 'mjsscan-bundle-tool.zip'
+          echo "PYTHONPATH=$PWD/mjsscan-bundle-tool.zip" >> "$GITHUB_ENV"
+          PYTHONPATH="$PWD/mjsscan-bundle-tool.zip" python -c "from mjsscan import bundle, __version__; bundle.check; print('bundle tool from MJSScan', __version__)"
+
+      - name: Build and sign the bundle
+        env:
+          BUNDLE_SIGNING_KEY: ${{ secrets.BUNDLE_SIGNING_KEY }}
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$BUNDLE_SIGNING_KEY" > "$RUNNER_TEMP/bundle.key"
+          name="MJSScan-data-$(date -u +%F).zip"
+          python -m mjsscan.bundle create --out "$name" --sign-key "$RUNNER_TEMP/bundle.key" ${NVD_API_KEY:+--api-key "$NVD_API_KEY"}
+          echo "NAME=$name" >> "$GITHUB_ENV"
+
+      - name: Check it before anyone can download it
+        run: |
+          pub=$(python -c "from mjsscan import bundle; print(bundle.VENDOR_KEY)")
+          if gh release download data -R "$REPO" -p 'MJSScan-data-latest.zip' -O previous.zip 2>/dev/null; then prev="--previous previous.zip"; else prev=""; fi
+          python -m mjsscan.bundle check "$NAME" --trust "$pub" $prev
+
+      - name: Publish
+        run: |
+          gh release view data -R "$REPO" >/dev/null 2>&1 || gh release create data -R "$REPO" --latest=false \
+            --title "MJSScan data bundle (weekly, signed)" --notes "Signed offline data bundle for isolated MJSScan servers."
+          cp "$NAME" MJSScan-data-latest.zip
+          sha=$(sha256sum "$NAME" | cut -d' ' -f1)
+          echo "$sha  MJSScan-data-latest.zip" > MJSScan-data-latest.zip.sha256
+          gh release upload data -R "$REPO" --clobber "$NAME" MJSScan-data-latest.zip MJSScan-data-latest.zip.sha256
+          # keep the newest three dated bundles
+          gh release view data -R "$REPO" --json assets --jq '.assets[].name' | grep -E '^MJSScan-data-[0-9]{4}-[0-9]{2}-[0-9]{2}\.zip$' \
+            | sort -r | tail -n +4 | while read -r old; do gh release delete-asset data "$old" -R "$REPO" -y; done
+          python -m mjsscan.bundle inspect "$NAME" | tail -1
+          echo "Published $NAME (sha256 $sha)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove the key from the runner
+        if: always()
+        run: rm -f "$RUNNER_TEMP/bundle.key"
