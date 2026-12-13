@@ -51,6 +51,11 @@ jobs:
         run: |
           umask 077
           printf '%s\n' "$BUNDLE_SIGNING_KEY" > "$RUNNER_TEMP/bundle.key"
+          # a key NVD rejects makes every lookup come back empty: try it first, and go without it (slower) if it is refused
+          if [ -n "$NVD_API_KEY" ] && ! curl -fsS -o /dev/null --retry 3 -H "apiKey: $NVD_API_KEY" 'https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1'; then
+            echo "::warning::NVD refused NVD_API_KEY, so this bundle is being built without it (much slower)"
+            NVD_API_KEY=""
+          fi
           name="MJSScan-data-$(date -u +%F).zip"
           python -m mjsscan.bundle create --out "$name" --sign-key "$RUNNER_TEMP/bundle.key" ${NVD_API_KEY:+--api-key "$NVD_API_KEY"}
           echo "NAME=$name" >> "$GITHUB_ENV"
