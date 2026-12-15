@@ -1,11 +1,10 @@
 {
-  "version": "2.0.74",
-  "date": "2026-12-13",
+  "version": "3.0.11",
+  "date": "2026-12-15",
   "notes": [
-    "The data bundle now holds the whole NVD list; the data needs about 400 MB of disk.",
-    "An online server takes the signed bundle once, then asks NVD only for changes.",
-    "AlmaLinux 8 advisories are in the bundle.",
-    "The setup wizard no longer asks for email; set it up in Settings."
+    "Container registry scanning: read your registries, list every image's software and grade each image.",
+    "Alpine and Debian advisories in the weekly data bundle; Red Hat module streams matched correctly.",
+    "In-place update from version 2 with Update Now."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
