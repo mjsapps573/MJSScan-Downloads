@@ -31,7 +31,7 @@
    "version": "3.0.11"
   },
   "MJSScan-linux.mjsupdate": {
-   "count": 0,
+   "count": 1,
    "id": 885879656,
    "uploaded": "2026-12-15T15:54:15Z",
    "version": "3.0.11"
@@ -213,7 +213,7 @@
   },
   {
    "date": "2026-12-16",
-   "downloads": 137,
+   "downloads": 138,
    "update_checks": 0
   }
  ],
@@ -395,5 +395,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-16T00:27:11+00:00"
+ "updated": "2026-12-16T17:49:12+00:00"
 }
