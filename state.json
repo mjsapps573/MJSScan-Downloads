@@ -13,7 +13,7 @@
    "version": "3.0.11"
   },
   "MJSScan-Setup-x64.exe": {
-   "count": 0,
+   "count": 1,
    "id": 885884220,
    "uploaded": "2026-12-15T15:54:56Z",
    "version": "3.0.11"
@@ -25,7 +25,7 @@
    "version": "3.0.11"
   },
   "MJSScan-Windows-x64.mjsupdate": {
-   "count": 0,
+   "count": 1,
    "id": 885884475,
    "uploaded": "2026-12-15T15:55:00Z",
    "version": "3.0.11"
@@ -215,6 +215,11 @@
    "date": "2026-12-16",
    "downloads": 138,
    "update_checks": 0
+  },
+  {
+   "date": "2026-12-17",
+   "downloads": 140,
+   "update_checks": 0
   }
  ],
  "retired": {
@@ -395,5 +400,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-16T17:49:12+00:00"
+ "updated": "2026-12-17T01:19:40+00:00"
 }
