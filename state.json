@@ -1,91 +1,91 @@
 {
  "assets": {
   "MJSScan-SHA256.txt": {
-   "count": 0,
+   "count": 1,
    "id": 885884349,
    "uploaded": "2026-12-15T15:54:18Z",
    "version": "3.0.11"
   },
   "MJSScan-Setup-arm64.exe": {
-   "count": 0,
+   "count": 1,
    "id": 885884193,
    "uploaded": "2026-12-15T15:54:51Z",
    "version": "3.0.11"
   },
   "MJSScan-Setup-x64.exe": {
-   "count": 2,
+   "count": 3,
    "id": 885884220,
    "uploaded": "2026-12-15T15:54:56Z",
    "version": "3.0.11"
   },
   "MJSScan-Windows-arm64.mjsupdate": {
-   "count": 0,
+   "count": 1,
    "id": 885884402,
    "uploaded": "2026-12-15T15:54:55Z",
    "version": "3.0.11"
   },
   "MJSScan-Windows-x64.mjsupdate": {
-   "count": 1,
+   "count": 2,
    "id": 885884475,
    "uploaded": "2026-12-15T15:55:00Z",
    "version": "3.0.11"
   },
   "MJSScan-linux.mjsupdate": {
-   "count": 1,
+   "count": 2,
    "id": 885879656,
    "uploaded": "2026-12-15T15:54:15Z",
    "version": "3.0.11"
   },
   "MJSScan-macOS-arm64.mjsupdate": {
-   "count": 0,
+   "count": 1,
    "id": 885879689,
    "uploaded": "2026-12-15T15:54:16Z",
    "version": "3.0.11"
   },
   "MJSScan-macOS-arm64.pkg": {
-   "count": 0,
+   "count": 1,
    "id": 885879674,
    "uploaded": "2026-12-15T15:54:15Z",
    "version": "3.0.11"
   },
   "MJSScan-macOS-x86_64.mjsupdate": {
-   "count": 0,
+   "count": 1,
    "id": 885879679,
    "uploaded": "2026-12-15T15:54:18Z",
    "version": "3.0.11"
   },
   "MJSScan-macOS-x86_64.pkg": {
-   "count": 0,
+   "count": 1,
    "id": 885879659,
    "uploaded": "2026-12-15T15:54:17Z",
    "version": "3.0.11"
   },
   "MJSScan-sbom.cdx.json": {
-   "count": 0,
+   "count": 1,
    "id": 885884209,
    "uploaded": "2026-12-15T15:54:17Z",
    "version": "3.0.11"
   },
   "MJSScan.deb": {
-   "count": 0,
+   "count": 1,
    "id": 885884483,
    "uploaded": "2026-12-15T15:55:06Z",
    "version": "3.0.11"
   },
   "MJSScan.noarch.rpm": {
-   "count": 0,
+   "count": 1,
    "id": 885886888,
    "uploaded": "2026-12-15T15:55:25Z",
    "version": "3.0.11"
   },
   "MJSScan.tar.gz": {
-   "count": 0,
+   "count": 1,
    "id": 885887181,
    "uploaded": "2026-12-15T15:55:25Z",
    "version": "3.0.11"
   },
   "MJSScan.tar.gz.sha256": {
-   "count": 0,
+   "count": 1,
    "id": 885887441,
    "uploaded": "2026-12-15T15:54:58Z",
    "version": "3.0.11"
@@ -223,7 +223,7 @@
   },
   {
    "date": "2026-12-18",
-   "downloads": 141,
+   "downloads": 154,
    "update_checks": 0
   }
  ],
@@ -405,5 +405,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-18T01:17:57+00:00"
+ "updated": "2026-12-18T16:52:31+00:00"
 }
