@@ -1,10 +1,10 @@
 {
-  "version": "3.0.11",
-  "date": "2026-12-15",
+  "version": "3.1.0",
+  "date": "2026-12-18",
   "notes": [
-    "Container registry scanning: read your registries, list every image's software and grade each image.",
-    "Alpine and Debian advisories in the weekly data bundle; Red Hat module streams matched correctly.",
-    "In-place update from version 2 with Update Now."
+    "Container images are read by a separate service that cannot open MJSScan's data.",
+    "Fixed library versions, checked at install; signed container image.",
+    "Registry reading: progress bars and clearer messages."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
