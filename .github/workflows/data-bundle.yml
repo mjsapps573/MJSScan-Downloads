@@ -48,7 +48,7 @@ jobs:
           pip install --quiet --require-hashes --only-binary=:all: -r "$RUNNER_TEMP/req.txt"
           gh release download bundle-tool -R "$REPO" -p 'mjsscan-bundle-tool.zip'
           # change this line whenever a new bundle tool is uploaded
-          echo '121f3f964c091454a72a51691f615ff06ec510659543253bbe008d2614d65cbe  mjsscan-bundle-tool.zip' | sha256sum -c -
+          echo 'c0a8e143cdb2489cd1a33ca6eecbdf386fdbcd0c2246adbb9bd2529cc3b6d6c6  mjsscan-bundle-tool.zip' | sha256sum -c -
           echo "PYTHONPATH=$PWD/mjsscan-bundle-tool.zip" >> "$GITHUB_ENV"
           PYTHONPATH="$PWD/mjsscan-bundle-tool.zip" python -c "from mjsscan import bundle, __version__; bundle.check; print('bundle tool from MJSScan', __version__)"
 
