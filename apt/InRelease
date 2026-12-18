@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: MJSScan
+Label: MJSScan
+Date: Fri, 18 Dec 2026 20:41:48 UTC
+Architectures: all amd64 arm64
+Description: MJSScan apt repository
+MD5Sum:
+ 4f8419906bc2c6b051533d7c3c48695b 913 Packages
+ c36545fafd53a8d56ae8bf0adc85b49c 570 Packages.gz
+SHA256:
+ b6cafc408a013b09197355ba3ab1128e743240561cf83b188707ba2fd238a827 913 Packages
+ 4cd187c04f275da6c358a68f2aca574ab8e240783a659928e437e7f827de934b 570 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEYDTOoLeAj0HSma5i42oiobUZ2vsFAmslmowACgkQ42oiobUZ
+2vvdhRAAiPRmCSAKBlZ/qlBHucMvfh7rXuq6x7D8Q4uzCHnUuTBa2kKW3Ft7GV+b
+ScIajdtmqUaU0dB8Kk6WvzINILxcN76p71RKpvHpzwFzIJrybOm7ne+3VJ8DTj/z
+jaDUVLZdXvhaOTXKjK7/ry82qRzWuGRP+LXa56KOYoo5e85/YBX0wjX61qe7PU2u
+IN442E5hvZj5Pl6L8oON0Y5brGmNkQkgUr/BP7Vp/7c/idRPMI6/dbXCgIKzg6kv
+J8jx9A6I7pSWBIsxPW7id9VquG+dtvjRUQnFq8DCfc0Rc6FKLaAgkWAjItR6bud9
+PkgPB6Y57v/ZJ1e+tfwSV92VqIU5rtmR+z8eXUgTZhDKuejoDDsb9+tK54+UP+7m
+1SEelptwlX1kyWKOkhfPx2ms/DpHNdK1aiMJ4WHkafB3KxJn56Ntp9Uc9n3yb+pA
+9HZcQbqlSpi+0eSabveI1CHhTAmO4r5Umt2TPsxpuyDIsxwgRvHH6iey85CowU1u
+vHZODBa1bynNHMnw8tROUDiKUioKRRk+Vt46EdoOhrmgA6eJ2NF/eIVgSuNVV9lm
+Rvn5SETZPrmxpaaR+jm7ehHTLdGnvL13RkZnLiF3tFEgCulTpxMVVPOvGhziixk/
+paw2o329O9nAt7VJnaQ8byee0FjEJ7OfkpTn2Fie/WryTWH6siM=
+=hgKy
+-----END PGP SIGNATURE-----

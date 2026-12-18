@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8"><title>MJSScan package repositories</title>
+<h1>MJSScan package repositories</h1>
+<h2>dnf (RHEL, AlmaLinux, Rocky, Fedora)</h2>
+<ul><li>mjsscan-3.1.0-1.noarch.rpm</li></ul>
+<pre>sudo rpm --import https://mjsapps573.github.io/MJSScan-Downloads/RPM-GPG-KEY-mjsscan
+sudo curl -o /etc/yum.repos.d/mjsscan.repo https://mjsapps573.github.io/MJSScan-Downloads/mjsscan.repo
+sudo dnf install mjsscan</pre>
+<h2>apt (Ubuntu, Debian)</h2>
+<ul><li>mjsscan_3.1.0_all.deb</li></ul>
+<pre>sudo curl -o /usr/share/keyrings/mjsscan-archive-keyring.gpg https://mjsapps573.github.io/MJSScan-Downloads/mjsscan-archive-keyring.gpg
+sudo curl -o /etc/apt/sources.list.d/mjsscan.sources https://mjsapps573.github.io/MJSScan-Downloads/mjsscan.sources
+sudo apt update &amp;&amp; sudo apt install mjsscan</pre>
+<p>Other downloads and the user guide: <a href="https://mjsapps.net/mjsscan/">mjsapps.net/mjsscan</a></p>
