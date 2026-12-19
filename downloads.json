@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T01:17:11+00:00",
+ "updated": "2026-12-19T15:47:18+00:00",
  "since": "2026-11-28",
- "downloads": 164,
+ "downloads": 165,
  "by_platform": {
   "Linux": 63,
   "Windows": 54,
-  "macOS": 47
+  "macOS": 48
  },
  "by_version": {
-  "3.1.0": 10,
+  "3.1.0": 11,
   "3.0.11": 17,
   "2.0.74": 5,
   "2.0.73": 3,
@@ -28,7 +28,7 @@
  "by_file": {
   "MJSScan-linux.mjsupdate": 6,
   "MJSScan-macOS-arm64.mjsupdate": 5,
-  "MJSScan-macOS-arm64.pkg": 19,
+  "MJSScan-macOS-arm64.pkg": 20,
   "MJSScan-macOS-x86_64.mjsupdate": 5,
   "MJSScan-macOS-x86_64.pkg": 18,
   "MJSScan-sbom.cdx.json": 5,
@@ -151,7 +151,7 @@
   },
   {
    "date": "2026-12-19",
-   "downloads": 164,
+   "downloads": 165,
    "update_checks": 0
   }
  ]
