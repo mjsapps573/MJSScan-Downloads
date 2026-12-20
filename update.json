@@ -1,10 +1,9 @@
 {
-  "version": "3.1.0",
-  "date": "2026-12-18",
+  "version": "3.1.1",
+  "date": "2026-12-20",
   "notes": [
-    "Container images are read by a separate service that cannot open MJSScan's data.",
-    "Fixed library versions, checked at install; signed container image.",
-    "Registry reading: progress bars and clearer messages."
+    "Homebrew packages whose fix is already installed are no longer reported",
+    "Linux installs on systems without tar no longer fail silently"
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
