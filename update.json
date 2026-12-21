@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
+  "version": "3.1.3",
   "date": "2026-12-20",
   "notes": [
-    "Homebrew packages whose fix is already installed are no longer reported",
-    "Linux installs on systems without tar no longer fail silently"
+    "Linux Mint Debian Edition (LMDE) is now matched to Debian's security advisories",
+    "The scanner no longer stops when the database is busy during a vulnerability data update"
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
