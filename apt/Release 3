@@ -1,0 +1,11 @@
+Origin: MJSScan
+Label: MJSScan
+Date: Mon, 21 Dec 2026 04:34:38 UTC
+Architectures: all amd64 arm64
+Description: MJSScan apt repository
+MD5Sum:
+ 7370473eb502d076ecaf05520eca12b2 918 Packages
+ 4cf817b0d2667cb2131faae2771af6b9 582 Packages.gz
+SHA256:
+ 99b4fb02aa3d1d58fd7529a6e2770bba5fecbd10275969887663c5be5ac6ed60 918 Packages
+ 9b865cfb0cf672fa9eaf6be23647fbb05563665658511fe91400ae2c363fcb9a 582 Packages.gz

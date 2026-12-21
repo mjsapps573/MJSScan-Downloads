@@ -1,0 +1,17 @@
+Package: mjsscan
+Version: 3.1.2
+Architecture: all
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 62502
+Depends: python3 (>= 3.10), python3-venv, systemd, openssl, tar
+Filename: ./mjsscan_3.1.2_all.deb
+Size: 62503482
+MD5sum: f878dbc21ac736ad6f5dc6d2f4ce45e8
+SHA1: 6f29a0b889837f24aa195f06b808ee95208d81fa
+SHA256: 305bab71ca37e8908df8b27b79a6c435ad0f717a0a811885262a0df52b5d5f03
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsscan/
+Description: Vulnerability scanner for small and medium networks, run as a service and managed from a web page
+ MJSScan finds the computers on your networks, checks them for known vulnerabilities, grades the result and emails reports. It runs as a service and is managed from a web page. Installing this package runs the same installer as the download from https://mjsapps.net/mjsscan/ (it needs internet access for Python packages the first time).
+
