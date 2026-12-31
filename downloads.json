@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T01:18:50+00:00",
+ "updated": "2026-12-31T04:08:46+00:00",
  "since": "2026-11-28",
- "downloads": 167,
+ "downloads": 176,
  "by_platform": {
-  "Linux": 63,
-  "Windows": 55,
-  "macOS": 49
+  "Linux": 64,
+  "Windows": 59,
+  "macOS": 53
  },
  "by_version": {
-  "3.1.3": 2,
+  "3.1.3": 11,
   "3.1.0": 11,
   "3.0.11": 17,
   "2.0.74": 5,
@@ -27,16 +27,16 @@
   "1.3.1": 2
  },
  "by_file": {
-  "MJSScan-linux.mjsupdate": 6,
-  "MJSScan-macOS-arm64.mjsupdate": 5,
-  "MJSScan-macOS-arm64.pkg": 21,
-  "MJSScan-macOS-x86_64.mjsupdate": 5,
-  "MJSScan-macOS-x86_64.pkg": 18,
+  "MJSScan-linux.mjsupdate": 7,
+  "MJSScan-macOS-arm64.mjsupdate": 6,
+  "MJSScan-macOS-arm64.pkg": 22,
+  "MJSScan-macOS-x86_64.mjsupdate": 6,
+  "MJSScan-macOS-x86_64.pkg": 19,
   "MJSScan-sbom.cdx.json": 5,
-  "MJSScan-Setup-arm64.exe": 17,
-  "MJSScan-Setup-x64.exe": 27,
-  "MJSScan-Windows-arm64.mjsupdate": 5,
-  "MJSScan-Windows-x64.mjsupdate": 6,
+  "MJSScan-Setup-arm64.exe": 18,
+  "MJSScan-Setup-x64.exe": 28,
+  "MJSScan-Windows-arm64.mjsupdate": 6,
+  "MJSScan-Windows-x64.mjsupdate": 7,
   "MJSScan.deb": 17,
   "MJSScan.noarch.rpm": 16,
   "MJSScan.tar.gz": 19
@@ -212,7 +212,7 @@
   },
   {
    "date": "2026-12-31",
-   "downloads": 167,
+   "downloads": 176,
    "update_checks": 0
   }
  ]
